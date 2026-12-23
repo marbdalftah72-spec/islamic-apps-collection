@@ -4,7 +4,7 @@
 
 كتالوج سلسلة **١٠٠ تطبيق إسلامي** — كل تطبيق فكرة مركّزة واحدة منفّذة كنظام متكامل في ملف HTML مستقل (عربي RTL، يعمل على الموبايل والحاسوب، حفظ محلي فقط)، إضافة إلى **«نُور»** التطبيق الإسلامي الشامل في [`index.html`](index.html).
 
-Built by **Ammar Studio** — AI engineering student, Egypt. [LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [GitHub](https://github.com/marbdalftah72-spec)
+Built by **Ammar Studio** — AI engineering student, Egypt. [LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [GitHub](https://github.com/marbdalftah72-spec)
 
 ---
 
